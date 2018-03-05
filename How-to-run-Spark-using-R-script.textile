@@ -21,8 +21,7 @@ hiveContext <- sparkRHive.init(sc) #To create hiveContext
 (comment : To enable Hive functionality, make sure that you have Hive enabled (-Phive) assembly JAR is available on all worker nodes; also, copy hive-site.xml into the conf directory of the Spark installation. It is important that Spark has access to hive-site.xml; otherwise, it will create its own Hive metastore and will not connect to your existing Hive warehouse.)
 "Spark SQL also supports reading and writing data stored in Apache Hive. However, since Hive has a large number of dependencies, it is not included in the default Spark assembly. Hive support is enabled by adding the -Phive and -Phive-thriftserver flags to Spark’s build. This command builds a new assembly jar that includes Hive. Note that this Hive assembly jar must also be present on all of the worker nodes, as they will need access to the Hive serialization and deserialization libraries (SerDes) in order to access data stored in Hive.
 
-Configuration of Hive is done by placing your hive-site.xml, core-site.xml (for security configuration), hdfs-site.xml (for HDFS configuration) file in conf/. Please note when running the query on a YARN cluster (cluster mode), the datanucleus jars under the lib directory and hive-site.xml under conf/ directory need to be available on the driver and all executors launched by the YARN cluster. The convenient way to do this is adding them through the --jars option and --file option of the spark-submit command."
-
+https://spark.apache.org/docs/1.6.2/building-spark.html#building-with-hive-and-jdbc-support
 
 
 1.3 Rscript 
