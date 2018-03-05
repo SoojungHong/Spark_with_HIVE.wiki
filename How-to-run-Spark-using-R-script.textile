@@ -4,7 +4,8 @@
 
 1.2. SparkR 
 - SparkR is package
-- In Spark 1.6.0; SparkR provides a distributed data frame on large datasets. SparkR also supports distributed machine learning using MLlib. (reference : https://spark.apache.org/docs/1.6.2/sparkr.html)
+- In Spark 1.6.0; SparkR provides a distributed data frame on large datasets. SparkR also supports distributed machine learning using MLlib. 
+- (reference : https://spark.apache.org/docs/1.6.2/sparkr.html)
 - can run SparkR in /usr/bin/sparkR
 
 1.3 Rscript 
