@@ -1,0 +1,2 @@
+1. Running a Spark wordcount program in R  
+http://mund-consulting.com/Blog/using-r-with-apache-spark/
