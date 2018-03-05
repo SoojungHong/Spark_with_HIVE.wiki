@@ -23,6 +23,8 @@ hiveContext <- sparkRHive.init(sc) #To create hiveContext
 
 https://spark.apache.org/docs/1.6.2/building-spark.html#building-with-hive-and-jdbc-support
 
+Spark application configurarion 
+https://www.cloudera.com/documentation/enterprise/5-7-x/topics/spark_applications_configuring.html
 
 1.3 Rscript 
 If you have R script, then /usr/bin/Rscript <r script filename> 
