@@ -17,10 +17,13 @@ head(df)
 
 2) input data from HIVE table
 hiveContext <- sparkRHive.init(sc) #To create hiveContext
-(problem : this throws the error like 'Spark SQL is not built with Hive support')
-(comment : To enable Hive functionality, make sure that you have Hive enabled (-Phive) assembly JAR is available on all worker nodes; also, copy hive-site.xml into the conf directory of the Spark installation. It is important that Spark has access to hive-site.xml; otherwise, it will create its own Hive metastore and will not connect to your existing Hive warehouse.)
-"Spark SQL also supports reading and writing data stored in Apache Hive. However, since Hive has a large number of dependencies, it is not included in the default Spark assembly. Hive support is enabled by adding the -Phive and -Phive-thriftserver flags to Spark’s build. This command builds a new assembly jar that includes Hive. Note that this Hive assembly jar must also be present on all of the worker nodes, as they will need access to the Hive serialization and deserialization libraries (SerDes) in order to access data stored in Hive.
 
+(problem) 
+The 'HiveContext' is not supported by default. Therefore, the line (hiveContext <- sparkRHive.init(sc) throws the error like 'Spark SQL is not built with Hive support')
+(solution) 
+To enable Hive functionality, make sure that you have Hive enabled (-Phive) assembly JAR is available on all worker nodes; also, copy hive-site.xml into the conf directory of the Spark installation. It is important that Spark has access to hive-site.xml; otherwise, it will create its own Hive metastore and will not connect to your existing Hive warehouse.)
+"Spark SQL also supports reading and writing data stored in Apache Hive. However, since Hive has a large number of dependencies, it is not included in the default Spark assembly. Hive support is enabled by adding the -Phive and -Phive-thriftserver flags to Spark’s build. This command builds a new assembly jar that includes Hive. Note that this Hive assembly jar must also be present on all of the worker nodes, as they will need access to the Hive serialization and deserialization libraries (SerDes) in order to access data stored in Hive.
+(solution reference)
 https://spark.apache.org/docs/1.6.2/building-spark.html#building-with-hive-and-jdbc-support
 
 Spark application configurarion 
