@@ -1,0 +1,1 @@
+![](https://www.tutorialspoint.com/hive/images/hive_architecture.jpg)
