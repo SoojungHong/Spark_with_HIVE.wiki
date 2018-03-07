@@ -3,3 +3,6 @@ http://mund-consulting.com/Blog/using-r-with-apache-spark/
 
 2. Spark Scala to HIVE (simple test)
 https://medium.com/@eric.ch.day/spark-scala-hive-sql-simple-tests-54afacdcc418
+
+3. HIVE Tutorial
+https://www.tutorialspoint.com/hive/hive_introduction.htm
