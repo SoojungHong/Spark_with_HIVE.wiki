@@ -33,5 +33,10 @@ datanucleus-core-3.2.10.jar
 (solution) 
 spark-shell --jars /usr/share/cmf/common_jars/datanucleus-api-jdo-3.2.6.jar,/usr/share/cmf/common_jars/datanucleus-rdbms-3.2.9.jar,/usr/share/cmf/common_jars/datanucleus-core-3.2.10.jar,/usr/share/cmf/common_jars/mysql-connector-java-5.0.8-bin.jar --files /etc/hive/conf/hive-site.xml
 
+spark-shell --jars /usr/share/cmf/common_jars/datanucleus-api-jdo-3.2.6.jar,/usr/share/cmf/common_jars/datanucleus-rdbms-3.2.9.jar,/usr/share/cmf/common_jars/datanucleus-core-3.2.10.jar,/usr/share/java/mysql-connector-java.jar --files /etc/hive/conf/hive-site.xml
+
+/usr/share/java/mysql-connector-java.jar
+
+
 
 
