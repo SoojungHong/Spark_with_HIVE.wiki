@@ -9,3 +9,6 @@ https://www.tutorialspoint.com/hive/hive_introduction.htm
 
 4. Dataframe example 
 https://medium.com/@thejasbabu/spark-dataframes-10c349de04c
+
+5. Zip file related 
+https://stackoverflow.com/questions/9985684/how-do-i-archive-multiple-files-into-a-zip-file-using-scala
