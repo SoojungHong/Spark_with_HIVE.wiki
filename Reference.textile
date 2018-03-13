@@ -12,3 +12,6 @@ https://medium.com/@thejasbabu/spark-dataframes-10c349de04c
 
 5. Zip file related 
 https://stackoverflow.com/questions/9985684/how-do-i-archive-multiple-files-into-a-zip-file-using-scala
+
+6. Load data into Hive table 
+https://milindjagre.wordpress.com/2017/08/03/post-39-hdpcd-load-data-into-a-hive-table-from-an-hdfs-directory/
