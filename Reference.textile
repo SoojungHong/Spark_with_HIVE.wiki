@@ -15,3 +15,4 @@ https://stackoverflow.com/questions/9985684/how-do-i-archive-multiple-files-into
 
 6. Load data into Hive table 
 https://milindjagre.wordpress.com/2017/08/03/post-39-hdpcd-load-data-into-a-hive-table-from-an-hdfs-directory/
+http://www.informit.com/articles/article.aspx?p=2756471&seqNum=4
