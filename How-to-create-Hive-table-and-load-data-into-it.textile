@@ -17,9 +17,12 @@ CREATE EXTERNAL TABLE pea_account_raw
 PARTITIONED BY
    (`date`DATE,
     hour INT)
+row format delimited 
+fields terminated by ','
+stored as textfile;
 
 [2] put .csv file to hadoop in /user/hive/warehouse/post39/
 hadoop fs -put pea_account_raw.csv /user/hive/warehouse/ 
 
 [3]  load data from hive (/usr/bin/hive run) 
-load data inpath '/user/hive/warehouse/post39/pea_account_raw.csv' into table pea_account_raw partition (date='2018-01-01', hour=1);
+load data inpath '/user/hive/warehouse/post39/pea_account_raw.csv' into table pea_account_raw partition (date='2018-01-01', hour=03);
