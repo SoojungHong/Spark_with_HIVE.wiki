@@ -1,0 +1,25 @@
+[1] create Hive table 
+CREATE EXTERNAL TABLE pea_account_raw
+(
+   party_id           BIGINT,
+   building_port_id   BIGINT,
+   cpe_equipment_id   BIGINT,
+   cpe_port_id        BIGINT,
+   cpe_mac            STRING,
+   `trigger`          STRING,
+   ts_created         TIMESTAMP,
+   ts_received        TIMESTAMP,
+   meta_past_id       BIGINT,
+   technical_value    DOUBLE,
+   cust_relevance     DOUBLE,
+   root_id            BIGINT
+)
+PARTITIONED BY
+   (`date`DATE,
+    hour INT)
+
+[2] put .csv file to hadoop in /user/hive/warehouse/post39/
+hadoop fs -put pea_account_raw.csv /user/hive/warehouse/ 
+
+[3]  load data from hive (/usr/bin/hive run) 
+load data inpath '/user/hive/warehouse/post39/pea_account_raw.csv' into table pea_account_raw partition (date='2018-01-01', hour=1);
