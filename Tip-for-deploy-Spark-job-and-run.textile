@@ -1,2 +1,5 @@
-[1] Resolve Invalid Signature
+[1] To Resolve Invalid Signature
 zip -d cookingpeas.jar META-INF/*.RSA META-INF/*.DSA META-INF/*.SF
+
+[2] To Enable .format("com.databricks.spark.csv") 
+spark-submit —class SimpleApp —packages com.databricks:spark-csv_2.10:1.1.0 cookingpeas.jar
