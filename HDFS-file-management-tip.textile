@@ -1,2 +1,5 @@
 [1] list files 
-#hadoop fs -ls /user/hive/warehouse/
+>hadoop fs -ls /user/hive/warehouse/
+
+[2] delete folder 
+>hadoop fs -rmr -R <directory_name>
