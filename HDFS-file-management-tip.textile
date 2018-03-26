@@ -1,0 +1,2 @@
+[1] list files 
+#hadoop fs -ls /user/hive/warehouse/
