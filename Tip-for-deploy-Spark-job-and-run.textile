@@ -1,0 +1,2 @@
+[1] Resolve Invalid Signature
+zip -d cookingpeas.jar META-INF/*.RSA META-INF/*.DSA META-INF/*.SF
