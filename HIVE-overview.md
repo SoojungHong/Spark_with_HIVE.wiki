@@ -5,5 +5,6 @@ Apache Hive is a data warehouse software project built on top of Apache Hadoop f
 ![](https://www.tutorialspoint.com/hive/images/hive_architecture.jpg)
 
 
-How HIVE works with Hadoop
+### How HIVE works with Hadoop
+
 ![](https://www.tutorialspoint.com/hive/images/how_hive_works.jpg)
